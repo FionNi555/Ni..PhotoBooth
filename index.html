@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nii..PhotoBooth</title>
+    
+    <!-- Google Font: Silkscreen -->
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="booth-frame">
+        
+        <!-- PAGE 1: CAPTURE -->
+        <section id="page-1" class="page active">
+            <h1 class="pixel-title">Nii..PhotoBooth</h1>
+            
+            <div class="camera-container">
+                <video id="video" autoplay playsinline></video>
+                <div id="countdown" class="giant-text"></div>
+                <div id="flash-overlay"></div>
+            </div>
+
+            <div class="ui-footer">
+                <div class="filter-controls">
+                    <span>COLOR</span>
+                    <label class="switch">
+                        <input type="checkbox" id="filter-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span>B&W</span>
+                </div>
+                <button id="start-btn">// START //</button>
+            </div>
+        </section>
+
+        <!-- PAGE 2: DOWNLOAD -->
+        <section id="page-2" class="page">
+            <h1 class="pixel-title">READY!</h1>
+            <div class="result-area">
+                <div class="strip-paper">
+                    <canvas id="final-canvas"></canvas>
+                </div>
+
+                <div class="share-panel">
+                    <h2 class="pixel-label">PHOTO READY</h2>
+                    
+                    <!-- NEW DOWNLOAD BUTTON -->
+                    <button id="download-btn" class="btn-pixel download">DOWNLOAD PHOTO</button>
+                    
+                    <div class="action-btns">
+                        <button class="btn-pixel secondary" onclick="location.reload()">// NEW SESSION //</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
